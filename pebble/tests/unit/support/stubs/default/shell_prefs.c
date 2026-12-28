@@ -8,6 +8,16 @@
 
 PBL_WEAK struct pbl_wire_channel prefs_chan;
 
+static bool s_timeline_reverse_buttons;
+
+PBL_WEAK bool timeline_prefs_get_reverse_buttons(void) {
+  return s_timeline_reverse_buttons;
+}
+
+PBL_WEAK void timeline_prefs_set_reverse_buttons(bool reverse) {
+  s_timeline_reverse_buttons = reverse;
+}
+
 static bool s_clock_24h;
 
 bool PBL_WEAK shell_prefs_get_clock_24h_style(void) {

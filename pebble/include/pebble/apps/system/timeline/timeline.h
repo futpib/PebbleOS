@@ -51,6 +51,7 @@ typedef struct {
   PeekLayer peek_layer;
 
   struct pbl_wire_subscriber blob_db_subscriber;
+  struct pbl_wire_subscriber prefs_subscriber;
   struct pbl_wire_subscriber focus_subscriber;
 
   AppTimer *inactive_timer_id;      //!< To go back to watchface after inactivity
